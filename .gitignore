@@ -1,0 +1,6 @@
+*.exe
+*.pdb
+*.zip
+self-test-results.txt
+last-error.txt
+settings.txt*
